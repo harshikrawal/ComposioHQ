@@ -28,10 +28,10 @@ allowBuilds:
   workerd: true
 
 catalog:
-  '@ai-sdk/openai': ^4.0.98
+  '@ai-sdk/openai': ^4.0.130
   '@arethetypeswrong/cli': ^0.18.5
-  '@clack/core': '^1.5.1'
-  '@clack/prompts': '^1.8.1'
+  '@clack/core': '^1.6.0'
+  '@clack/prompts': '^1.9.0'
   '@cloudflare/vitest-pool-workers': 0.23.0
   '@cloudflare/workers-types': ^4.20260702.1
   '@composio/client': 0.1.0-alpha.75
@@ -44,8 +44,8 @@ catalog:
   '@effect/platform-node-shared': ^0.60.0
   '@effect/vitest': ^0.29.0
   '@mastra/core': ^1.50.1
-  '@modelcontextprotocol/sdk': ^1.32.1
-  '@types/bun': ^1.4.3
+  '@modelcontextprotocol/sdk': ^1.32.2
+  '@types/bun': ^1.4.5
   '@typescript/native-preview': 7.0.0-dev.20260703.1
   ai: ^7.0.14
   dotenv: ^17.4.2
@@ -55,12 +55,12 @@ catalog:
   picocolors: ^1.1.1
   pnpm: ^11.9.0
   publint: ^0.3.25
-  tsdown: ^0.23.1
+  tsdown: ^0.23.8
   tsx: ^4.23.15
   typescript: ^6.0.3
   '@vitest/ui': ^4.1.10
   vitest: ^4.1.10
-  wrangler: ^4.151.2
+  wrangler: ^4.171.1
   zod: ^4.4.3
   zod-to-json-schema: ^3.25.2
 

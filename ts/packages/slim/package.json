@@ -110,7 +110,7 @@
     "openai": "catalog:",
     "picocolors": "catalog:",
     "pusher-js": "^8.6.0",
-    "semver": "^7.8.5",
+    "semver": "^7.8.6",
     "zod-to-json-schema": "catalog:"
   },
   "repository": {
