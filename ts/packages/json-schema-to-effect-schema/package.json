@@ -33,7 +33,7 @@
   },
   "license": "ISC",
   "dependencies": {
-    "@cfworker/json-schema": "^4.1.1",
+    "@cfworker/json-schema": "^4.1.8",
     "effect": "catalog:"
   },
   "devDependencies": {
